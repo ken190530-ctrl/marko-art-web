@@ -1,0 +1,11 @@
+{
+  "title": "Marko",
+  "description": "Explore and shop for MARKO-ART marker pens with an engaging, user-friendly interface designed for artists and creatives to discover vibrant products and colors.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
